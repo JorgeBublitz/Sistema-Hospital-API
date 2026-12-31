@@ -1,12 +1,12 @@
-﻿<p align="center"><img src="./assets/banner.svg" alt="Sustema Hospital API — Healthcare Backend" width="100%" /></p>
+﻿<p align="center"><img src="./assets/banner.svg" alt="Sistema Hospital API — Healthcare Backend" width="100%" /></p>
 
 <div align="center">
 
-# Sustema Hospital API
+# Sistema Hospital API
 
 **API REST para gestão hospitalar com controle de acesso por papéis (RBAC), Prisma ORM, PostgreSQL e documentação OpenAPI/Swagger.**
 
-[![CI](https://github.com/JorgeBublitz/sustema-hospital-api/actions/workflows/ci.yml/badge.svg)](https://github.com/JorgeBublitz/sustema-hospital-api/actions/workflows/ci.yml)
+[![CI](https://github.com/JorgeBublitz/Sistema-Hospital-API/actions/workflows/ci.yml/badge.svg)](https://github.com/JorgeBublitz/Sistema-Hospital-API/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-Express_5-339933?style=flat-square&logo=node.js&logoColor=white)](https://expressjs.com/)
 [![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?style=flat-square&logo=prisma&logoColor=white)](https://www.prisma.io/)
@@ -22,7 +22,7 @@
 
 ## Visão Geral
 
-A **Sustema Hospital API** é uma API REST construída com Node.js, Express 5, TypeScript, Prisma e PostgreSQL para gerenciar a operação de um hospital: usuários, médicos, enfermeiros, secretários, pacientes e agendamentos clínicos, com autenticação JWT, autorização granular por perfil (`ADMIN`, `SECRETARY`, `DOCTOR`, `NURSE`) e documentação interativa via Swagger UI.
+A **Sistema Hospital API** é uma API REST construída com Node.js, Express 5, TypeScript, Prisma e PostgreSQL para gerenciar a operação de um hospital: usuários, médicos, enfermeiros, secretários, pacientes e agendamentos clínicos, com autenticação JWT, autorização granular por perfil (`ADMIN`, `SECRETARY`, `DOCTOR`, `NURSE`) e documentação interativa via Swagger UI.
 
 ## Funcionalidades
 
@@ -48,7 +48,7 @@ flowchart LR
 ```
 
 ```text
-sustema-hospital-api/
+Sistema-Hospital-API/
 ├── .github/workflows/ci.yml      # Pipeline CI (Postgres 16, migrate diff, typecheck, lint, test, build)
 ├── prisma/
 │   ├── schema.prisma             # Modelos User, Doctor, Nurse, Secretary, Patient, Appointment
